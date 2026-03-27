@@ -1,0 +1,55 @@
+:root {
+    /* Colors */
+    --color-primary: #0047C6; /* Logo & Active items blue */
+    --color-primary-hover: #003AA3;
+    --color-text-main: #1C1D22;
+    --color-text-muted: #6E7381;
+    --color-text-light: #A1A5B3;
+    
+    --color-bg-sidebar: #F4F6F9;
+    --color-bg-main: #FFFFFF;
+    
+    --color-border: #E8EBEF;
+    --color-border-dark: #D1D5DB;
+
+    /* Event Category Colors */
+    --tag-event: #E5E9FA;
+    --tag-event-text: #0047C6;
+    
+    --tag-training: #E4E5E7;
+    --tag-training-text: #6E7381;
+    
+    --tag-task: #E6F1FE;
+    --tag-task-text: #0066FF;
+
+    --tag-env: #FEE7E6;
+    --tag-env-text: #D92D20;
+
+    /* Calendar Block Colors */
+    --block-purple: #D7DEFB;
+    --block-purple-text: #1C1D22;
+    --block-blue: #004ADD;
+    --block-blue-text: #FFFFFF;
+    --block-red: #FBD7D7;
+    --block-red-text: #1C1D22;
+    --block-gray: #E0E2E7;
+    --block-gray-text: #1C1D22;
+
+    /* Legend Dot Colors */
+    --dot-blue: #0047C6;
+    --dot-darkblue: #1C2B59;
+    --dot-red: #D92D20;
+    --dot-gray: #A1A5B3;
+    --dot-darkgray: #6E7381;
+
+    /* Typography */
+    --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    
+    /* Layout Variables */
+    --header-height: 64px;
+    --sidebar-width: 320px;
+    --nav-icon-size: 36px;
+    
+    /* Grid calculation for Calendar */
+    --time-row-height: 85px; /* 1 hour = 85px */
+}

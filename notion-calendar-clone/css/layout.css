@@ -1,0 +1,151 @@
+/* layout.css */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Top Navigation */
+.top-nav {
+    height: var(--header-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    background-color: var(--color-bg-main);
+    /* No border bottom in the image, or a very light shadow */
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    height: 100%;
+}
+
+.nav-links a {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    position: relative;
+    padding: 0 4px;
+}
+
+.nav-links a.active {
+    color: var(--color-primary);
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: var(--color-primary);
+}
+
+.nav-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* Workspace (Sidebar + Main) */
+.workspace {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+
+/* Sidebar */
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--color-bg-sidebar);
+    display: flex;
+    flex-direction: column;
+    padding: 32px;
+    overflow-y: auto;
+}
+
+.sidebar-header {
+    margin-bottom: 24px;
+}
+
+.add-event-btn {
+    margin-bottom: 32px;
+}
+
+.sidebar-section {
+    margin-bottom: 32px;
+}
+.sidebar-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 16px;
+}
+.section-header .section-title {
+    margin-bottom: 0; /* Override because it's inline */
+}
+
+.split-legends {
+    display: flex;
+    gap: 24px;
+}
+.legend-column {
+    flex: 1;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    background-color: var(--color-bg-main);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.main-header {
+    padding: 32px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.calendar-board {
+    flex: 1;
+    overflow: auto;
+    padding: 0 40px 40px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.calendar-grid {
+    flex: 1 0 auto;
+    display: flex;
+    background-color: var(--color-bg-sidebar);
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.time-column {
+    display: flex;
+    flex-direction: column;
+    width: 60px;
+    flex-shrink: 0;
+}
+
+.days-wrapper {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+}

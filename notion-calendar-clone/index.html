@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chronogram</title>
+    <!-- CSS imports -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Top Navigation -->
+      <header class="top-nav">
+        <div class="logo">Chronogram</div>
+        <nav class="nav-links">
+          <a href="#" class="active">대시보드</a>
+          <a href="#">주간업무계획</a>
+          <a href="#">인원현황</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn" aria-label="Search">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+          <button class="icon-btn has-notification" aria-label="Notifications">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+            </svg>
+          </button>
+          <button class="icon-btn" aria-label="Profile">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+          <button class="icon-btn" aria-label="Settings">
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="12" cy="12" r="3"></circle>
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Workspace -->
+      <div class="workspace">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <div class="date-large">26.03.25</div>
+            <div class="date-subtitle">TODAY</div>
+          </div>
+          <button class="add-event-btn">
+            <svg
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+              stroke="currentColor"
+              stroke-width="2"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            Add Event
+          </button>
+
+          <div class="sidebar-section">
+            <h3 class="section-title">출타자 명단</h3>
+            <div class="absent-list" id="absent-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="sidebar-section wrap-today">
+            <div class="section-header">
+              <h3 class="section-title">TODAY'S SCHEDULE</h3>
+              <span class="schedule-count">TOTAL 5</span>
+            </div>
+            <div class="today-schedule" id="today-schedule">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="sidebar-section split-legends">
+            <div class="legend-column">
+              <h3 class="section-title">주요 현황</h3>
+              <div class="legend-list" id="status-legend">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+            <div class="legend-column">
+              <h3 class="section-title">주요 업무</h3>
+              <div class="legend-list" id="work-legend">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+          <header class="main-header">
+            <div class="title-area">
+              <h1>주간 일정</h1>
+              <p class="subtitle">3월 4주차 일정</p>
+            </div>
+            <div class="view-toggles">
+              <button class="toggle-btn">Month</button>
+              <button class="toggle-btn active">Week</button>
+              <button class="toggle-btn">Day</button>
+            </div>
+          </header>
+
+          <div class="calendar-board">
+            <!-- Calendar View populated by JS -->
+            <div class="calendar-grid" id="calendar-grid">
+              <div class="time-column" id="time-column"></div>
+              <div class="days-wrapper" id="days-wrapper"></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

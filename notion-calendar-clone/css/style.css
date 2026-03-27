@@ -1,0 +1,133 @@
+/* style.css */
+body {
+    font-family: var(--font-family);
+    color: var(--color-text-main);
+    background-color: var(--color-bg-sidebar);
+}
+
+/* Typography styles */
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.date-large {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
+.date-subtitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-primary);
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.section-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    margin-bottom: 16px;
+}
+
+.schedule-count {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--color-text-light);
+}
+
+.title-area h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: var(--color-text-muted);
+    margin-top: 8px;
+}
+
+/* Base Buttons */
+.add-event-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 16px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+.add-event-btn:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--nav-icon-size);
+    height: var(--nav-icon-size);
+    color: var(--color-text-muted);
+    border-radius: 50%;
+    transition: background-color 0.2s, color 0.2s;
+    position: relative;
+}
+.icon-btn:hover {
+    background-color: var(--color-border);
+    color: var(--color-text-main);
+}
+.icon-btn.has-notification::after {
+    content: '';
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--dot-red);
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+/* Toggle Buttons */
+.view-toggles {
+    display: inline-flex;
+    background-color: var(--color-border);
+    border-radius: 20px;
+    padding: 2px;
+}
+.toggle-btn {
+    padding: 8px 16px;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text-muted);
+}
+.toggle-btn.active {
+    background-color: white;
+    color: var(--color-primary);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Scrollbar styling for a cleaner look */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--color-border-dark);
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-text-muted);
+}

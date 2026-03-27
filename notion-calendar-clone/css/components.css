@@ -1,0 +1,214 @@
+/* css/components.css */
+
+/* --- Absentees --- */
+.absent-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+.absent-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+.absent-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.status-gray-light {
+  background-color: var(--color-bg-sidebar); /* actually a light gray */
+  color: var(--color-text-muted);
+}
+
+/* --- Today's Schedule Timeline --- */
+.today-schedule {
+  position: relative;
+  padding-left: 20px;
+}
+.today-schedule::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 0;
+  left: 7px;
+  width: 2px;
+  background-color: var(--color-border);
+}
+.today-item {
+  position: relative;
+  margin-bottom: 24px;
+}
+.today-item:last-child {
+  margin-bottom: 0;
+}
+.timeline-dot {
+  position: absolute;
+  left: -20px;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 0 1px var(--color-border);
+  z-index: 1;
+}
+.timeline-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+.timeline-time {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-main);
+}
+.timeline-tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+.tag-event {
+  background-color: var(--tag-event);
+  color: var(--tag-event-text);
+}
+.tag-training {
+  background-color: var(--tag-training);
+  color: var(--tag-training-text);
+}
+.tag-task {
+  background-color: var(--tag-task);
+  color: var(--tag-task-text);
+}
+.tag-env {
+  background-color: var(--tag-env);
+  color: var(--tag-env-text);
+}
+
+.timeline-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+/* --- Legends --- */
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+.legend-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-main);
+}
+
+/* --- Calendar Grid System --- */
+
+.day-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-left: 1px solid var(--color-border);
+  position: relative;
+}
+.grid-cell {
+  height: var(--time-row-height);
+  border-bottom: 1px solid var(--color-border);
+}
+.grid-cell.time-header,
+.grid-cell.day-header {
+  height: 70px; /* Header is taller */
+  border-top: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg-sidebar); /* Header bg color */
+}
+.day-header.is-today {
+  background-color: var(--color-bg-main);
+  border-top: 3px solid var(--color-primary);
+  color: var(--color-primary);
+}
+.day-header.is-today .day-date {
+  color: var(--color-primary);
+}
+.time-label {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 8px;
+  font-size: 12px;
+  color: var(--color-text-light);
+  font-weight: 500;
+}
+.day-name {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+.day-date {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+/* --- Event Blocks --- */
+.calendar-event {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  border-radius: 6px;
+  padding: 8px;
+  overflow: hidden;
+  z-index: 5;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+.calendar-event:hover {
+  transform: scale(1.02);
+  z-index: 10;
+}
+.event-time {
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.event-title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Event Types */
+.block-purple {
+  background-color: var(--block-purple);
+  color: var(--block-purple-text);
+}
+.block-blue {
+  background-color: var(--block-blue);
+  color: var(--block-blue-text);
+}
+.block-red-light {
+  background-color: var(--block-red);
+  color: var(--block-red-text);
+}
+.block-gray {
+  background-color: var(--block-gray);
+  color: var(--block-gray-text);
+}
